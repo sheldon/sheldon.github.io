@@ -82,14 +82,6 @@ main {
     font-size: clamp(1.12rem, 2vw, 1.35rem);
 }
 
-.side-project {
-    max-width: 44rem;
-    margin-top: 1.25rem;
-    padding-left: 1rem;
-    border-left: 3px solid var(--gold);
-    color: var(--muted);
-}
-
 .hero-actions,
 .links {
     display: flex;
@@ -271,10 +263,10 @@ footer {
 }
 
 .cv-header h1 {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(3rem, 7vw, 5.25rem);
+    font-family: inherit;
+    font-size: clamp(2.5rem, 5vw, 4rem);
     line-height: 1;
-    letter-spacing: -0.055em;
+    letter-spacing: -0.035em;
 }
 
 .cv-header .eyebrow {
@@ -327,8 +319,8 @@ footer {
 
 .cv-bottom {
     display: grid;
-    grid-template-columns: 15rem minmax(0, 1fr);
-    gap: 4.5rem;
+    grid-template-columns: 0.8fr 1.3fr 1.3fr;
+    gap: 2rem;
     margin-top: 0.5rem;
     padding-top: 2.25rem;
     border-top: 1px solid var(--line);
@@ -348,7 +340,7 @@ footer {
 
 .cv-bottom > div + div {
     border-left: 1px solid var(--line);
-    padding-left: 2.25rem;
+    padding-left: 2rem;
 }
 
 .cv-sidebar h2,
